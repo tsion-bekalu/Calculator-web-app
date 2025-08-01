@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <div class="big_container">
+            <input id="display" readonly placeholder="0">
+        <div class="button-row">
+            <button onclick="clearDisplay()" class="clear">C</button>
+            <button onclick="deleteLast()" class="del operation">DEL</button>
+            <button onclick="appendToDisplay('%')" class="operation">%</button>
+            <button onclick="appendToDisplay('+')" class="operation">+</button>
+        </div>
+        <div class="button-row">
+            <button onclick="appendToDisplay('7')" class="num">7</button>
+            <button onclick="appendToDisplay('8')" class="num">8</button>
+            <button onclick="appendToDisplay('9')" class="num">9</button>
+            <button onclick="appendToDisplay('-')" class="min operation">-</button>
+        </div>
+        <div class="button-row">
+            <button onclick="appendToDisplay('4')" class="num">4</button>
+            <button onclick="appendToDisplay('5')" class="num">5</button>
+            <button onclick="appendToDisplay('6')" class="num">6</button>
+            <button onclick="appendToDisplay('*')" class="operation">*</button>
+        </div>
+        <div class="button-row">
+            <button onclick="appendToDisplay('1')" class="num">1</button>
+            <button onclick="appendToDisplay('2')" class="num">2</button>
+            <button onclick="appendToDisplay('3')" class="num">3</button>
+            <button onclick="appendToDisplay('/')" class="operation">/</button>
+        </div>
+        <div class="button-row">
+            <button onclick="appendToDisplay('0')" class="zero num">0</button>
+            <button onclick="appendToDisplay('.')" class="num">.</button>
+            <button onclick="calculate()" class="equal operation">=</button>
+            
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
